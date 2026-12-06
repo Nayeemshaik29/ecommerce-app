@@ -1,5 +1,7 @@
 # E-commerce Console App 🛒
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="E-commerce Console App banner"/></p>
+
 > A **layered Java console application** for customers, products, orders and payments, built to practise clean architecture before moving to Spring.
 
 ![Java](https://img.shields.io/badge/Java-orange?logo=openjdk)
